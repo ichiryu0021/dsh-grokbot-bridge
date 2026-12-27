@@ -1,0 +1,47 @@
+{
+  "name": "dsh-grokbot-bridge",
+  "version": "1.2.1",
+  "type": "module",
+  "private": true,
+  "description": "Connect the Grok Bot desktop app to DeepSeek Harness through a local MCP connector, so Grok Bot can start, continue and monitor DSH tasks on this computer.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "grok-bot",
+    "mcp",
+    "bridge"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/bridge.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

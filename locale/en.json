@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Grok Bot bridge",
+    "description": "Connect the Grok Bot desktop app to DeepSeek Harness through a local custom MCP connector, so Grok Bot can start, continue, and monitor DSH work on this computer while you are away. It can also steer-send into a running turn, inject model-facing context, and switch a session's DSH permission preset when you explicitly ask (possibly to full access with no approvals). Open the Grok Bot panel at the bottom of the DSH sidebar to copy connector settings, pause the bridge, or reset its connection token. The bridge listens on loopback only with a per-run token; add it only to a personal Bot. DSH approval prompts and questions still need you on this computer. Both DSH and the Grok Bot desktop app must be running."
+  }
+}
